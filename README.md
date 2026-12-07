@@ -29,6 +29,9 @@ per response, plus a drift verdict. The memory line makes the style
 appear; nothing checks it holds. This does. No dictionary bundled, that
 list is ASD's.
 
+Public runs measuring Karpathy's ASD-STE100 one-line tip across six coding
+models live on [WorkloadBench](https://workloadbench.brenhq.com/asd-ste100).
+
 Path: [`skills/ste-audit/SKILL.md`](./skills/ste-audit/SKILL.md)
 
 ### Memory Audit
